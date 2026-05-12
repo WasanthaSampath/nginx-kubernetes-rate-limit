@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: proxy-config-fixed-window
+  namespace: rate-limit-demo
+  labels:
+    rate-limit-algo: fixed-window
+data:
+  RATE_LIMIT_ALGO: "fixed_window"
+  RATE_LIMIT: "10"

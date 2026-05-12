@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: proxy-config-token-bucket
+  namespace: rate-limit-demo
+  labels:
+    rate-limit-algo: token-bucket
+data:
+  RATE_LIMIT_ALGO: "token_bucket"
+  RATE_LIMIT: "10"
+  BURST_SIZE: "20"
